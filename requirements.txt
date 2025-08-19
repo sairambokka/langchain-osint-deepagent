@@ -1,0 +1,4 @@
+streamlit
+langchain-nvidia-ai-endpoints
+deepagents
+exa_py
